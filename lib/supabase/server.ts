@@ -1,5 +1,6 @@
 import { createServerClient } from '@supabase/ssr';
 import { cookies } from 'next/headers';
+import type { CookieOptions } from "@supabase/ssr";
 
 export async function createClient() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -9,7 +10,7 @@ export async function createClient() {
   return createServerClient(url, key, {
     cookies: {
       getAll: () => cookieStore.getAll(),
-      setAll: (values) => {
+      setAll: (values: { name: string; value: string; options: CookieOptions }[]) => {
         try { values.forEach(({ name, value, options }) => cookieStore.set(name, value, options)); }
         catch { /* Server components cannot always write cookies; middleware refreshes sessions. */ }
       }

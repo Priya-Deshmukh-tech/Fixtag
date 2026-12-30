@@ -5,7 +5,7 @@ import ReceiptOcr from "@/components/ReceiptOcr";
 import { QRCodeSVG } from "qrcode.react";
 import {
   Activity, AirVent, ArrowDownRight, ArrowUpRight, Bell, Check, ChevronDown,
-  ChevronRight, CircleHelp, Clock3, FileText, Filter, Fridge, Gauge, Home,
+  ChevronRight, CircleHelp, Clock3, FileText, Filter, Refrigerator, Gauge, Home,
   LayoutDashboard, Menu, MoreHorizontal, Plus, Search, Settings, ShieldCheck,
   Smartphone, Sparkles, WashingMachine, Wrench, X, Zap
 } from "lucide-react";
